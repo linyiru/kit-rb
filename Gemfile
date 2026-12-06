@@ -16,4 +16,4 @@ gem "rbs", "~> 3.5"
 gem "simplecov", "~> 1.1", require: false
 gem "steep", "~> 1.7"
 gem "vcr", "~> 6.3"
-gem "webmock", "~> 3.23"
+gem "webmock", "~> 4.0"
